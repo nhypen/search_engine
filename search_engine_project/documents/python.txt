@@ -1,0 +1,2 @@
+Python to popularny język programowania.
+Nadaje się do automatyzacji, aplikacji webowych i analizy danych.

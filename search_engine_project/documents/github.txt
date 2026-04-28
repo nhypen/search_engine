@@ -1,0 +1,2 @@
+GitHub służy do przechowywania projektów programistycznych.
+Można tam publikować kod i tworzyć portfolio.
